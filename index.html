@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yaamin - Portolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        body {
+            background-color: #f9ecee;
+            color: #3e2f5b;
+            line-height: 1.6;
+        }
+        .container {
+            width: 90%;
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+        .hero {
+            background-color: #fff;
+            padding: 3rem 1rem;
+            border-bottom: 2px solid #f4c542;
+        }
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+            border: 3px solid #f4c542;
+        }
+        .hero h1 span {
+            color: #f4c542;
+        }
+        .tagline {
+            font-size: 1.2rem;
+            color: #6d5a88;
+            margin: 0.5rem 0 1.5rem;
+        }
+        .btn {
+            background-color: #3e2f5b;
+            color: #fff;
+            padding: 0.7rem 1.5rem;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background-color: #5a3f7a;
+        }
+        .about, .skills, footer {
+            background-color: #f5f5f5;
+            margin-top: 2rem;
+            padding: 2rem 1rem;
+            border-radius: 12px;
+        }
+        h2 {
+            margin-bottom: 1rem;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        ul li {
+            margin: 0.5rem 0;
+            font-weight: 500;
+        }
+        footer a {
+            color: #3e2f5b;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+        @media (max-width: 600px) {
+            .tagline {
+                font-size: 1rem;
+            }
+            .btn {
+                padding: 0.6rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="hero">
+        <div class="container">
+            <img src="WhatsApp Image 2025-07-07 at 5.57.10 PM.jpeg" alt="My photo" class="profile-img" />
+            <h1>Hello, I'm <span>Yaamin</span></h1>
+            <p class="tagline">Aspiring Web Developer | Creative Thinker | Learner</p>
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+    </header>
+    <section class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I am passionate about crafting clean and elegant web experiences, With a love for learning and
+                creativity, I aim to build meaningful projects.</p>
+        </div>
+
+    </section>
+    <section class="skills">
+        <div class="container">
+            <h2>What I Do</h2>
+            <ul>
+                <li>Web Design</li>
+                <li>Fronted Development</li>
+                <li>Creative Problem Solving</li>
+            </ul>
+        </div>
+    </section>
+    <footer id="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <p>Email: yaamin@email.com</p>
+            <p>Follow Me:
+                <a href="#">Instagram</a> |
+                <a href="#">LinkedIn</a>
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>
